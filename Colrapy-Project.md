@@ -11,7 +11,7 @@
 <img width="70%" alt="Frame 69" src="https://github.com/user-attachments/assets/4caeab53-ad5e-4505-8585-2d14ef43fecd">
 
 ## 서비스 주요 화면
-<img width="70%" alt="Frame 63" src="https://github.com/user-attachments/assets/350004e7-da29-4a58-aafb-dc49510e4160">
+<img width="70%" alt="Shot" src="https://github.com/user-attachments/assets/11540acd-4907-434f-86fb-560fb2c949e7">
 
 
 ## 기여한 부분
