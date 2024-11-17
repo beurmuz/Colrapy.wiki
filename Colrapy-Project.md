@@ -68,9 +68,9 @@ Colrapy 프로젝트는 일상에서 마주하는 `다양한 감정을 색으로
 
 
 ## 시스템 구성도
-<img width="70%" alt="image 3" src="https://github.com/user-attachments/assets/41573054-721c-4f70-92ab-32f65bd1cc57">
+<img width="80%" alt="image 3" src="https://github.com/user-attachments/assets/41573054-721c-4f70-92ab-32f65bd1cc57">
 
 
 ## DataBase
-![202624102-febc77db-6233-4f95-92f0-37f03208a730](https://github.com/user-attachments/assets/fba643d3-b297-41e2-9e14-4b01d827b6a2)
+<img width="80%" alt="db" src="https://github.com/user-attachments/assets/fba643d3-b297-41e2-9e14-4b01d827b6a2">
 
